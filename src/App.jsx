@@ -50,7 +50,7 @@ function HomePage() {
                         onClose={() => setModalOpen(false)}
                         title="Модальное окно"
                     >
-                        <p>Здесь может быть любой контент.</p>
+                        <p>Подтвердить.</p>
                         <Button onClick={() => setModalOpen(false)}>Подтвердить</Button>
                     </Modal>
                 </section>
@@ -97,7 +97,9 @@ function MapPage() {
             <h1>Map</h1>
             <section className="card">
                 <h2>Яндекс Карта</h2>
-                <Map center={mapCenter} markers={mapMarkers} zoom={12} />
+                <Map center={mapCenter}
+                 markers={mapMarkers}
+                  zoom={12} />
             </section>
         </>
     );
