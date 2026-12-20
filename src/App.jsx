@@ -22,7 +22,10 @@ function HomePage() {
     const [page, setPage] = useState(1);
     const [modalOpen, setModalOpen] = useState(false);
 
-    const items = Array.from({ length: 15 }, (_, index) => `Элемент ${index + 1}`);
+    const items = Array.from(
+    { length: 150 },
+    (_, index) => `Элемент ${index + 1}`
+);
     const pageSize = 3;
     const visibleItems = items.slice((page - 1) * pageSize, page * pageSize);
 
@@ -34,10 +37,8 @@ function HomePage() {
                     <h2>Button</h2>
                     <div className="row">
                         <Button onClick={() => setMessage('Primary нажата')}>Primary</Button>
-                        <Button variant="secondary" onClick={() => setMessage('Secondary нажата')}>
-                            Secondary
-                        </Button>
-                        <Button disabled>Disabled</Button>
+                        <Button variant="secondary" onClick={() => setMessage('Secondary нажата')}>Secondary</Button>
+                        <Button variant="daunger" onClick={() => setMessage('Зря')}>Не делай этого</Button>
                     </div>
                     <p className="note" role="status">{message}</p>
                 </section>
@@ -51,20 +52,21 @@ function HomePage() {
                         title="Модальное окно"
                     >
                         <p>Подтвердить.</p>
-                        <Button onClick={() => setModalOpen(false)}>Подтвердить</Button>
+                        <Button onClick={() => setModalOpen(false)}>Подтверждаю</Button>
                     </Modal>
                 </section>
 
                 <section className="card">
                     <h2>Form / Input</h2>
                     <Form onSubmit={setFormData}>
-                        <Input label="Имя" name="name" placeholder="Введи имя" required />
+                        <Input label="Имя" name="name" placeholder="Введите имя" required />
+                        <Input label="Телефон" name="phone" placeholder="Введите номер телефона"/>
                         <Input label="Email" name="email" type="email" required placeholder="example@mail.ru" />
                         <Button type="submit">Отправить</Button>
                     </Form>
                     {formData && (
                         <p className="note" role="status">
-                            Данные получены: {formData.name}, {formData.email}
+                            Данные получены: {formData.name}, {formData.phone}, {formData.email}
                         </p>
                     )}
                 </section>

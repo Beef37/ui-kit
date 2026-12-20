@@ -75,6 +75,13 @@ p {
     align-items: start;
 }
 
+.row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 .card {
     background: white;
     padding: 22px;
@@ -82,10 +89,31 @@ p {
     border-radius: 12px;
 }
 
-.row, .pagination {
+.pagination {
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 6px;
+}
+
+.pagination .button,
+.pagination-ellipsis {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination-ellipsis {
+    color: #646d80;
+}
+
+.pagination-slot {
+    min-height: 40px;
 }
 
 .button {
@@ -106,6 +134,12 @@ p {
     color: #242a38;
 }
 
+.button-daunger {
+    opacity: .5;
+    background-color: red;
+    color: white;
+}
+
 .button:disabled {
     opacity: .5;
     cursor: not-allowed;
@@ -114,6 +148,7 @@ p {
 .button:not(:disabled):hover {
     filter: brightness(.92);
 }
+
 
 button:focus-visible, a:focus-visible, input:focus-visible {
     outline: 2px solid #305dcc;
@@ -166,9 +201,6 @@ button:focus-visible, a:focus-visible, input:focus-visible {
     border-bottom: 1px solid #e8ebf0;
 }
 
-.pagination .button {
-    padding: 8px 11px;
-}
 
 .modal {
     width: min(420px, calc(100% - 32px));
@@ -219,4 +251,55 @@ button:focus-visible, a:focus-visible, input:focus-visible {
     .card {
         padding: 18px;
     }
+}
+
+.ui-select {
+    font: inherit;
+    background: white;
+    cursor: pointer;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e6edfe;
+    color: #305dcc;
+    font-weight: bold;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.skeleton {
+    background: #e2e5ec;
+    border-radius: 6px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skeleton {
+        animation: none;
+    }
+}
+
+.empty-state {
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #646d80;
 }
