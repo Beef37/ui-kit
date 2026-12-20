@@ -1,3 +1,5 @@
+import './Form.css';
+
 export default function Form({ children, onSubmit }) {
     function handleSubmit(event) {
         event.preventDefault();

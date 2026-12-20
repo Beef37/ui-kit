@@ -1,0 +1,24 @@
+.field {
+    display: grid;
+    gap: 6px;
+}
+
+.field label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input {
+    width: 100%;
+    border: 1px solid #bdc5d4;
+    border-radius: 7px;
+    padding: 10px 12px;
+}
+
+.input-error {
+    border-color: #c52a38;
+}
+
+.error {
+    color: #c52a38;
+}

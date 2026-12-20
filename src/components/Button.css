@@ -1,0 +1,31 @@
+.button {
+    padding: 10px 15px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.button-primary {
+    background: #305dcc;
+    color: white;
+}
+
+.button-secondary {
+    background: white;
+    border-color: #bec7d8;
+    color: #242a38;
+}
+
+.button-danger {
+    background: #dc2626;
+    color: white;
+}
+
+.button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.button:not(:disabled):hover {
+    filter: brightness(.92);
+}

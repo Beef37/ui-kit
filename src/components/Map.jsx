@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import './Map.css';
 
 const defaultCenter = [55.0302, 82.9204];
 const emptyMarkers = [];

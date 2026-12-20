@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #242a38;
+    background: #f5f6f9;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 0 0 24px;
+}
+
+h2 {
+    font-size: 19px;
+    margin: 0 0 18px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid #305dcc;
+    outline-offset: 3px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}

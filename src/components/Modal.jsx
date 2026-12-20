@@ -1,5 +1,6 @@
 import { useEffect, useRef, useId } from 'react';
 import Button from './Button.jsx';
+import './Modal.css';
 
 export default function Modal({ open, onClose, title, children }) {
     const dialogRef = useRef(null);

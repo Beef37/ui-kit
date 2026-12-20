@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Button, Input, Form, Pagination, Modal, Router, Map } from './components';
+import './App.css';
 
 function Header() {
     return (

@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import './Router.css';
 
 export default function Router({ routes, children }) {
     return (

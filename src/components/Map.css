@@ -1,0 +1,15 @@
+.map {
+    width: 100%;
+    background: #eef0f4;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.map-placeholder {
+    background: #eef0f4;
+    padding: 24px;
+    border-radius: 8px;
+    text-align: center;
+    color: #646d80;
+    overflow-wrap: anywhere;
+}

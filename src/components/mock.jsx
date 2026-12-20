@@ -1,4 +1,6 @@
 import {useId, useState} from 'react';
+import './mock.css';
+import './Input.css';
 
 export function Select({label, options = [], ...props}) {
     const id = useId()

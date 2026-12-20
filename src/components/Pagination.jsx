@@ -1,3 +1,5 @@
+import './Pagination.css';
+
 import Button from './Button.jsx';
 
 function getPages(page, totalPages) {
